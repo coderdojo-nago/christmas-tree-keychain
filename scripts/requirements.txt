@@ -1,0 +1,6 @@
+bpy==5.3.1
+numpy
+shapely
+trimesh
+mapbox_earcut
+pillow
